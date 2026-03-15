@@ -1,0 +1,6 @@
+# Pipeline configuration
+# Path to the raw FASTQ file (relative to the Snakefile)
+input_fastq: "barcode77.fastq"
+
+# Output directory
+output_dir: "results"

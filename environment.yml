@@ -1,0 +1,16 @@
+name: biostat_case
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Python 3.11 is required — NanoPlot depends on pysam, which does not
+  # support Python >= 3.13. Do not change this without testing NanoPlot.
+  - python=3.11
+  - snakemake-minimal>=7.0
+  - nanoplot>=1.41
+  - biopython>=1.81
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - seaborn>=0.12
+  - numpy>=1.24
